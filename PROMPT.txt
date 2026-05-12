@@ -1,0 +1,20 @@
+I'd like to build an app for movie recommendation 'movie_recommandation_sc' (folder with that name already created) in claude_training directory:
+* as a source it scraps website "senscritique.com"
+*the simple logic behind is collaborative filtering or, more broadly, a recommendation engine. I put as an input in an app a movie (exemple 'fight club') in the back it scans all the 'top 10' rankings of senscritique users and rank the frequency distribution of other movies that are found in all of them that includes 'fight club'.
+
+*to find 'tops 10' ranking we start with the page with all users: https://www.senscritique.com/searchUser?page=1, there for examplewe click on one user and we get on its page :https://www.senscritique.com/Sergent_Pepper, then we can either find a tops 10 FILMS object there either goes through (top 10 Films) https://www.senscritique.com/liste/top_10_films/261902, copy these movies in a db with the user name next to it. If I try to go straight to 'https://www.senscritique.com/liste/top_10_films' it's 404 not found.
+
+it's displaid 2.2 million results on the searchuser page but I see 500 pages *16users = ~8000 showed users in the pages, so I don't know how these numbers are reconciliated. anyway in a first phase I want to focus on the 50 top users in terms of followers (displaid under the user name). Keep mind that not allf of them have a top10 movies in their page.
+
+
+*2 years ago I started something : see file 'app_movie_advisor_jupyter.ipynb'. I insist DO NOT follow the logic of the file if you don't think it's the better the way to do, read it to understand what I am looking for
+
+*I was thinking first build the DB by scraping
+
+
+
+
+*obscuria
+*contoruner les problemes de scraping, ip address etc, vpn ? 
+*challenger le prompt d'abord
+*commencer POC avec 10 pages

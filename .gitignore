@@ -1,0 +1,45 @@
+# --- Secrets ---
+.env
+.env.*
+*.key
+*.pem
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Virtual environment ---
+venv/
+.venv/
+env/
+
+# --- SQLite database & data dumps ---
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+data/
+
+# --- Playwright cache & traces ---
+.playwright/
+playwright-report/
+test-results/
+trace.zip
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Logs ---
+*.log
+logs/
